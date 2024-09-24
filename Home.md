@@ -1,2 +1,1 @@
-Welcome to the test wiki!
-[MajorHelp (13).pdf](https://github.com/user-attachments/files/17119114/MajorHelp.13.pdf)
+![Submission (1)](https://github.com/user-attachments/assets/21780aeb-debe-4d29-91df-0e70fda74bac)
